@@ -1,3 +1,5 @@
+theme = "Dracula"
+
 [editor]
 shell = ["fish", "-c"]
 cursorline = true
